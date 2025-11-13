@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cart_button_text">В корзину</string>
+    <string name="menu_button_title">Результаты расчета</string>
+    <string name="yandex_button_text">Войти с VK</string>
+    <string name="vk_button_text">Войти с Yandex</string>
+</resources>
