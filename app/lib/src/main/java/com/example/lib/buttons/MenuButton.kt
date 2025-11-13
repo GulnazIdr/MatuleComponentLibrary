@@ -17,6 +17,8 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.lib.R
 import com.example.lib.theme.CustomTheme
+import com.example.lib.theme.black
+import com.example.lib.theme.green
 
 @Composable
 fun MenuButton(
@@ -35,7 +37,8 @@ fun MenuButton(
             Icon(
                 painter = painterResource(R.drawable.res),
                 contentDescription = "result icon",
-                modifier = Modifier.size(32.dp)
+                modifier = Modifier.size(32.dp),
+                tint = green
             )
 
             Spacer(modifier = Modifier.width(17.dp))
@@ -46,15 +49,14 @@ fun MenuButton(
                     fontSize = buttonState.typography().fontSize,
                     fontWeight = buttonState.typography().fontWeight,
                     lineHeight = buttonState.typography().lineHeight,
-                    color = buttonState.typography().color,
+                    color = black,
                     letterSpacing = buttonState.typography().letterSpacing
                 )
 
                 Spacer(modifier = Modifier.height(10.dp))
 
                 Text(
-                    // TODO: plural
-                    text = "$resultCount ",
+                    text = "$resultCount новый результат",
                     fontSize = CustomTheme.customTypography.captionRegular.fontSize,
                     fontWeight = CustomTheme.customTypography.captionRegular.fontWeight,
                     lineHeight = CustomTheme.customTypography.captionRegular.lineHeight,
@@ -68,11 +70,11 @@ fun MenuButton(
 
 @Preview
 @Composable
-private fun MenuButtonPrev() {
+fun MenuButtonPrev() {
     MenuButton(
         resultCount = 1,
         onClick = {},
-        buttonState = ButtonState.Chips(
+        buttonState = ButtonState.Menu(
             ButtonBaseState(
                 containerColor = CustomTheme.customColors.whiteColor,
                 contentColors = CustomTheme.customColors.blackColor,

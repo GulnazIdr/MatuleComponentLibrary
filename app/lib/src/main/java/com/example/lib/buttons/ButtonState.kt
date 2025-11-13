@@ -6,9 +6,6 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.lib.theme.CustomTheme
-import com.example.lib.theme.CustomTypography
-
-
 
 interface ButtonState {
     fun height(): Dp
@@ -20,7 +17,7 @@ interface ButtonState {
     fun typography(): TextStyle
 
     class Big(
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         override fun height() = 56.dp
         override fun width() = 335.dp
@@ -34,7 +31,7 @@ interface ButtonState {
     }
 
     class Medium(
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         @Composable
         override fun typography(): TextStyle = CustomTheme.customTypography.textRegular
@@ -47,7 +44,7 @@ interface ButtonState {
     }
 
     class Chips(
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         @Composable
         override fun typography(): TextStyle = CustomTheme.customTypography.textMedium
@@ -60,7 +57,7 @@ interface ButtonState {
     }
 
     class Small(
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         @Composable
         override fun typography(): TextStyle = CustomTheme.customTypography.captionSemibold
@@ -73,7 +70,7 @@ interface ButtonState {
     }
 
     class Login(
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         @Composable
         override fun typography(): TextStyle = CustomTheme.customTypography.title3Medium
@@ -84,7 +81,7 @@ interface ButtonState {
     }
 
     class Menu (
-        val buttonBaseState: ButtonBaseState
+        private val buttonBaseState: ButtonBaseState
     ): ButtonState{
         @Composable
         override fun typography(): TextStyle = CustomTheme.customTypography.title3Medium
@@ -96,7 +93,7 @@ interface ButtonState {
 }
 
 data class ButtonBaseState(
-    val containerColor: Color,
-    val contentColors: Color,
-    val borderColor: Color
+    val containerColor: Color = Color.Unspecified,
+    val contentColors: Color = Color.Unspecified,
+    val borderColor: Color = Color.Unspecified
 )

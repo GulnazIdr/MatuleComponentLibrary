@@ -4,4 +4,11 @@
     <string name="menu_button_title">Результаты расчета</string>
     <string name="yandex_button_text">Войти с VK</string>
     <string name="vk_button_text">Войти с Yandex</string>
+    <string name="submit_text">Подтвердить</string>
+    <string name="add_customer_text">Добавить заказчика</string>
+    <string name="add_project_text">Добавить проект</string>
+    <string name="add">Добавить</string>
+    <string name="remove">Убрать</string>
+    <string name="popular">Популярные</string>
+    <string name="undo">Отменить</string>
 </resources>

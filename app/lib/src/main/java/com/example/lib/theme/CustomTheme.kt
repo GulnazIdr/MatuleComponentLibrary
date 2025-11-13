@@ -12,6 +12,7 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
+import com.example.lib.theme.inputStroke
 
 @Immutable
 data class CustomColors(
@@ -28,7 +29,9 @@ data class CustomColors(
     val descriptionColor: Color = description,
     val cardStringColor: Color = cardString,
     val default: Color = Color.Unspecified,
-    val transparent: Color = Color.Transparent
+    val transparent: Color = Color.Transparent,
+    val inputStrokeColor: Color = inputStroke,
+    val captionColor: Color = caption
 )
 
 @Immutable

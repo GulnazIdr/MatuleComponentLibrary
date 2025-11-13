@@ -71,7 +71,7 @@ fun CartButton(
 
 @Preview
 @Composable
-private fun CartButtonPrev() {
+fun CartButtonPrev() {
     CartButton(
         onClick = {},
         buttonState = ButtonState.Big(
